@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inverse Square Law Playground</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Inverse Square Law</h1>
+      <p class="subtitle">Playground sliders. Predict first, then check.</p>
+    </header>
+
+    <main class="layout">
+      <section class="panel" id="canvasPanel">
+        <div id="canvasContainer"></div>
+      </section>
+
+      <section class="panel controls">
+        <h2>Controls</h2>
+
+        <div class="control">
+          <label for="distance">Distance (m)</label>
+          <div id="distance"></div>
+        </div>
+
+        <div class="control">
+          <label for="strength">Source strength (relative)</label>
+          <div id="strength"></div>
+        </div>
+
+        <div class="control inline">
+          <div id="normalise"></div>
+          <label for="normalise">Normalise to 1 m</label>
+        </div>
+
+        <div class="readouts">
+          <h2>Readouts</h2>
+          <div class="readout"><span>Distance</span><strong id="rDist">-</strong></div>
+          <div class="readout"><span>Intensity</span><strong id="rI">-</strong></div>
+          <div class="readout"><span>Relative to 1 m</span><strong id="rRel">-</strong></div>
+        </div>
+
+        <div class="tasks">
+          <h2>Try this</h2>
+          <ol>
+            <li>Set distance to 1 m. Note the intensity.</li>
+            <li>Double the distance. What should happen to intensity?</li>
+            <li>Find the distance where intensity is about 25% of the 1 m value.</li>
+          </ol>
+        </div>
+
+        <div class="buttons">
+          <button id="resetBtn" type="button">Reset</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Model: intensity ∝ strength / distance². Units are relative for now.</p>
+    </footer>
+
+    <script src="sketch.js"></script>
+  </body>
+</html>
